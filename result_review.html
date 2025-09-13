@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Result Review - Neurolab</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Review Test Results</h1>
+        <nav>
+            <a href="doctor_dashboard.html">Dashboard</a>
+            <a href="prescribe_test.html">Prescribe Test</a>
+            <a href="patient_records.html">Patient Records</a>
+            <a href="#">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Ramesh Patel - Blood Test</h2>
+        <p><strong>Date:</strong> 2025-09-10</p>
+        <p><strong>Findings:</strong></p>
+        <textarea rows="10" cols="80">Hemoglobin slightly low. Cholesterol within normal range.</textarea>
+
+        <button onclick="saveAnnotations()">Save Annotations</button>
+    </main>
+
+    <script>
+        function saveAnnotations() {
+            alert("Annotations saved successfully!");
+            // Hook this function to actual backend logic later
+        }
+    </script>
+</body>
+</html>

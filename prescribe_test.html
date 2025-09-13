@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Prescribe Test - Neurolab</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Prescribe Test</h1>
+        <nav>
+            <a href="doctor_dashboard.html">Dashboard</a>
+            <a href="patient_records.html">Patient Records</a>
+            <a href="result_review.html">Review Results</a>
+            <a href="#">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <form action="#" method="POST">
+            <label for="patient">Select Patient:</label>
+            <select id="patient" name="patient">
+                <option value="ramesh">Ramesh Patel</option>
+                <option value="meera">Meera Shah</option>
+                <!-- Populate dynamically -->
+            </select>
+
+            <label for="test-type">Test Type:</label>
+            <input type="text" id="test-type" name="test_type" placeholder="e.g. Blood Test" required />
+
+            <label for="notes">Additional Notes:</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Write details..."></textarea>
+
+            <button type="submit">Prescribe Test</button>
+        </form>
+    </main>
+</body>
+</html>

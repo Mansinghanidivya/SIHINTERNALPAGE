@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Doctor Dashboard - Neurolab</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Doctor Dashboard</h1>
+        <nav>
+            <a href="prescribe_test.html">Prescribe Test</a>
+            <a href="patient_records.html">Patient Records</a>
+            <a href="result_review.html">Review Results</a>
+            <a href="#">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Your Patients</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Age</th>
+                    <th>Last Test Date</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ramesh Patel</td>
+                    <td>45</td>
+                    <td>2025-09-10</td>
+                    <td><a href="result_review.html">View Results</a></td>
+                </tr>
+                <tr>
+                    <td>Meera Shah</td>
+                    <td>32</td>
+                    <td>2025-09-08</td>
+                    <td><a href="result_review.html">View Results</a></td>
+                </tr>
+                <!-- Add more patients dynamically -->
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
